@@ -108,32 +108,23 @@ let choise = (prompt("Enter a number of month: "))
 let num1 = parseInt(prompt("Enter a first number: "));
 let num2 = parseInt(prompt("Enter a second number: "));
 
-if (num1 > num2) {
-    alert("First number bigger");
-}
-else if (num1 < num2) {
-    alert("Second number bigger");
-}
-else {
-    alert("They are equal");
-}
+let result = num1 > num2 
+    ? "First number bigger" 
+    : num1 < num2 ? "Second number bigger" : "They are equal";
+alert(result);
+
 //2
 let number1 = parseInt(prompt("Enter a number: "))
-if(number1 % 5 == 0){
-    alert("Kratne 5")
-}
-else{
-    alert("ne krante 5")
-}
+let kratnost = number1 % 5 === 0 ? "Kratne 5" : "ne krante 5";
+
+alert(kratnost);
 
 //3
 
-let planet = String(prompt("Enter yout planet: "))
-if(planet === "Earth" || planet === "earth"){
-    alert("Hello human!")
-}
-else{
-    alert("Hello alein !")
-}
+let planet = String(prompt("Enter your planet: "));
+
+let answer = (planet === "Earth" || planet === "earth") ? "Hello human!" : "Hello alien!";
+
+alert(answer);
 
 
